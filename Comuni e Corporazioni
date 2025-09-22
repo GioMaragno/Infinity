@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Interattivo: Comuni e Arti Medievali</title>
+  <!-- Tailwind CSS for modern styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* A little custom style for better UI feedback */
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .question-card.correct {
+      background-color: #f0fdf4; /* Tailwind green-50 */
+      border-color: #bbf7d0;   /* Tailwind green-200 */
+    }
+    .question-card.incorrect {
+      background-color: #fef2f2; /* Tailwind red-50 */
+      border-color: #fecaca;   /* Tailwind red-200 */
+    }
+  </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+  <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-2xl w-full max-w-3xl mx-auto">
+    <header class="text-center mb-8">
+      <h1 class="text-3xl sm:text-4xl font-bold text-gray-800">Quiz: Comuni e Arti Medievali</h1>
+      <p class="text-gray-600 mt-2">Metti alla prova la tua conoscenza della storia medievale italiana basandoti sul testo fornito.</p>
+    </header>
+
+    <div id="quiz-container" class="space-y-6">
+      
+      <!-- Domanda 1 -->
+      <div id="q1" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">1. Le Arti maggiori comprendevano principalmente:</p>
+        <div class="space-y-3">
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q1" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Contadini e pastori</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q1" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Mercanti, banchieri e notai</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q1" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Calzolai e falegnami</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q1" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Soldati mercenari e capitani di ventura</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+
+      <!-- Domanda 2 -->
+      <div id="q2" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">2. Perché fu introdotta la figura del Podestà?</p>
+        <div class="space-y-3">
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q2" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Per comandare l’esercito comunale in guerra</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q2" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Per governare con imparzialità e ridurre le lotte interne</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q2" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Per rappresentare esclusivamente gli interessi delle Arti minori</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q2" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Per riscuotere le tasse per conto dell'Imperatore</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+
+      <!-- Domanda 3 -->
+      <div id="q3" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">3. Quale figura rappresentava gli interessi delle Arti minori e del popolo?</p>
+        <div class="space-y-3">
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q3" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il vescovo-conte</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q3" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il Capitano del Popolo</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q3" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il Podestà</label>
+          <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q3" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Un rappresentante dei nobili feudatari</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+      
+      <!-- Domanda 4 -->
+      <div id="q4" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">4. Com’era composta principalmente la milizia comunale?</p>
+        <div class="space-y-3">
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q4" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Da soldati professionisti stipendiati</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q4" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Da cavalieri nobili provenienti dalle campagne</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q4" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Da cittadini non professionisti come bottegai e contadini</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q4" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Da truppe inviate dal Papa a difesa della città</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+      
+      <!-- Domanda 5 -->
+      <div id="q5" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">5. Quale tra queste città è una delle quattro principali Repubbliche marinare menzionate nel testo?</p>
+        <div class="space-y-3">
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q5" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Milano</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q5" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Firenze</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q5" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Roma</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q5" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Pisa</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+      
+      <!-- Domanda 6 -->
+      <div id="q6" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">6. Chi era Roberto il Guiscardo?</p>
+        <div class="space-y-3">
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q6" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Un mercante della Repubblica di Amalfi</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q6" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Un condottiero normanno che conquistò il Sud Italia</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q6" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> L'ultimo vescovo-conte di Milano</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q6" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il fondatore della prima Arte maggiore</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+
+      <!-- Domanda 7 -->
+      <div id="q7" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">7. L'ascesa delle Corporazioni nelle città italiane portò a una perdita di potere per quale figura?</p>
+        <div class="space-y-3">
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q7" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il Capitano del Popolo</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q7" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il vescovo-conte</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q7" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il Re dei Normanni</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q7" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il capo dei mercanti veneziani</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+
+      <!-- Domanda 8 -->
+      <div id="q8" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">8. Secondo il testo, su quali aree commerciali si concentrava in particolare la Repubblica di Venezia?</p>
+        <div class="space-y-3">
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q8" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Scambi con le Americhe e il Nuovo Mondo</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q8" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Rotte commerciali con il Nord Europa</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q8" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Commerci con l'Oriente e il Nord Africa</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q8" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Il controllo del commercio del grano in Sicilia</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+
+      <!-- Domanda 9 -->
+      <div id="q9" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">9. Per quale motivo i Comuni ricorrevano a mercenari o a truppe nobiliari?</p>
+        <div class="space-y-3">
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q9" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Perché la milizia cittadina non era professionale per guerre su larga scala</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q9" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Perché i cittadini si rifiutavano di combattere per il Comune</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q9" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Per obbedire a un ordine diretto del Papa</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q9" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> Perché era meno costoso che mantenere un esercito proprio</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+
+      <!-- Domanda 10 -->
+      <div id="q10" class="question-card p-6 border border-gray-200 rounded-xl transition-all duration-300">
+        <p class="text-lg font-semibold text-gray-900 mb-4">10. Quale compromesso veniva talvolta raggiunto tra i Comuni e i nobili feudatari?</p>
+        <div class="space-y-3">
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q10" value="a" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> I nobili cedevano tutte le loro terre ai Comuni.</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q10" value="b" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> I Comuni pagavano un tributo annuale ai nobili.</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q10" value="c" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> I nobili ottenevano residenza in città in cambio di supporto militare</label>
+            <label class="flex items-center p-3 rounded-lg hover:bg-gray-100 cursor-pointer border border-gray-200"><input type="radio" name="q10" value="d" class="h-5 w-5 text-blue-600 focus:ring-blue-500 border-gray-300 mr-3"> I nobili venivano nominati a capo delle Arti maggiori.</label>
+        </div>
+        <button class="verify-btn mt-4 px-5 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">Verifica</button>
+        <div class="feedback mt-3 text-sm font-medium"></div>
+      </div>
+
+    </div>
+
+    <!-- Sezione Risultati -->
+    <div class="mt-8 pt-6 border-t border-gray-200 text-center">
+      <button id="submit-btn" class="w-full sm:w-auto px-8 py-3 bg-green-600 text-white font-bold rounded-lg hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-50 transition-transform transform hover:scale-105">Mostra Punteggio Finale</button>
+      <div id="results" class="mt-4 text-xl font-bold text-gray-800"></div>
+    </div>
+
+  </div>
+
+  <script>
+    // Data for the quiz. This makes it easier to manage questions and answers.
+    const quizData = [
+      { id: 'q1', correct: 'b', correctMsg: 'Corretto! Le Arti maggiori erano quelle dei banchieri, mercanti e notai.', wrongMsg: 'Sbagliato. Le Arti maggiori erano mercanti, banchieri e notai.' },
+      { id: 'q2', correct: 'b', correctMsg: 'Esatto. Il Podestà, venendo da un\'altra città, doveva governare con imparzialità.', wrongMsg: 'No, il Podestà veniva nominato per governare con imparzialità e ridurre i conflitti.' },
+      { id: 'q3', correct: 'b', correctMsg: 'Giusto! Il Capitano del Popolo difendeva gli interessi delle Arti minori e del popolo.', wrongMsg: 'Sbagliato. Era il Capitano del Popolo a rappresentare le Arti minori.' },
+      { id: 'q4', correct: 'c', correctMsg: 'Corretto! La milizia comunale era formata da cittadini comuni, non da soldati di professione.', wrongMsg: 'No. Era composta da cittadini non professionisti, come bottegai o mercanti.' },
+      { id: 'q5', correct: 'd', correctMsg: 'Esatto! Il testo menziona Amalfi, Pisa, Genova e Venezia come principali Repubbliche marinare.', wrongMsg: 'No, Pisa era una delle quattro principali Repubbliche marinare.' },
+      { id: 'q6', correct: 'b', correctMsg: 'Bravo! Roberto il Guiscardo fu un famoso condottiero normanno.', wrongMsg: 'No. Roberto il Guiscardo era un condottiero normanno che conquistò il Sud Italia.' },
+      { id: 'q7', correct: 'b', correctMsg: 'Corretto! Il potere delle Arti crebbe a discapito dell\'autorità del vescovo-conte.', wrongMsg: 'Sbagliato. L\'ascesa dei comuni e delle Arti ridusse il potere del vescovo-conte.' },
+      { id: 'q8', correct: 'c', correctMsg: 'Esatto! Come dice il testo, Venezia si specializzò nei commerci con l\'Oriente e il Nord Africa.', wrongMsg: 'Errato. Il testo specifica che Venezia si concentrò su Oriente e Nord Africa.' },
+      { id: 'q9', correct: 'a', correctMsg: 'Giusto! Si usavano truppe professionali per le guerre più importanti, dato che la milizia cittadina non era addestrata.', wrongMsg: 'No, il motivo era che la milizia cittadina non era adatta a guerre prolungate o su larga scala.' },
+      { id: 'q10', correct: 'c', correctMsg: 'Perfetto! In cambio della residenza in città, i nobili fornivano truppe addestrate o guidavano la difesa.', wrongMsg: 'No, l\'accordo prevedeva che i nobili ottenessero residenza in cambio di supporto militare.' }
+    ];
+
+    // This array will store the user's answers ('correct', 'incorrect', or null).
+    const userAnswers = new Array(quizData.length).fill(null);
+
+    // Add event listeners to all 'Verifica' buttons.
+    document.querySelectorAll('.verify-btn').forEach((button, index) => {
+      button.addEventListener('click', () => {
+        checkAnswer(index);
+      });
+    });
+
+    // Add event listener to the final 'Submit' button.
+    document.getElementById('submit-btn').addEventListener('click', showResults);
+
+    /**
+     * Checks the answer for a specific question.
+     * @param {number} questionIndex - The index of the question in the quizData array.
+     */
+    function checkAnswer(questionIndex) {
+      const questionData = quizData[questionIndex];
+      const questionEl = document.getElementById(questionData.id);
+      const feedbackEl = questionEl.querySelector('.feedback');
+      const radios = document.getElementsByName(questionData.id);
+      const button = questionEl.querySelector('.verify-btn');
+
+      let selectedValue;
+      for (const radio of radios) {
+        if (radio.checked) {
+          selectedValue = radio.value;
+        }
+        // Disable radio buttons after checking to prevent changing the answer.
+        radio.disabled = true;
+      }
+      
+      if (!selectedValue) {
+        feedbackEl.textContent = 'Per favore, seleziona una risposta prima di verificare.';
+        feedbackEl.className = 'feedback mt-3 text-sm font-medium text-yellow-600';
+        // Re-enable radios if none was selected, so the user can try again.
+        for (const radio of radios) {
+          radio.disabled = false;
+        }
+        return;
+      }
+      
+      if (selectedValue === questionData.correct) {
+        feedbackEl.textContent = questionData.correctMsg;
+        feedbackEl.className = 'feedback mt-3 text-sm font-medium text-green-700';
+        questionEl.classList.add('correct');
+        userAnswers[questionIndex] = 'correct';
+      } else {
+        feedbackEl.textContent = questionData.wrongMsg;
+        feedbackEl.className = 'feedback mt-3 text-sm font-medium text-red-700';
+        questionEl.classList.add('incorrect');
+        userAnswers[questionIndex] = 'incorrect';
+      }
+      
+      // Disable the button after it has been clicked.
+      button.disabled = true;
+      button.classList.add('opacity-50', 'cursor-not-allowed');
+    }
+
+    /**
+     * Calculates and displays the final score.
+     */
+    function showResults() {
+      // First, run checkAnswer for any unanswered questions.
+      quizData.forEach((data, index) => {
+          if (userAnswers[index] === null) {
+              const questionEl = document.getElementById(data.id);
+              const feedbackEl = questionEl.querySelector('.feedback');
+              const radios = document.getElementsByName(data.id);
+              radios.forEach(r => r.disabled = true); // Disable unanswered questions
+              const button = questionEl.querySelector('.verify-btn');
+              button.disabled = true;
+              button.classList.add('opacity-50', 'cursor-not-allowed');
+              feedbackEl.textContent = "Non hai risposto a questa domanda.";
+              feedbackEl.className = 'feedback mt-3 text-sm font-medium text-gray-500';
+              questionEl.classList.add('incorrect');
+          }
+      });
+      
+      const correctCount = userAnswers.filter(answer => answer === 'correct').length;
+      const totalQuestions = quizData.length;
+      const resultsEl = document.getElementById('results');
+      
+      let resultMessage = '';
+      const score = (correctCount / totalQuestions) * 100;
+
+      if (score < 50) {
+        resultMessage = 'Puoi fare di meglio! Ripassa l\'argomento e riprova.';
+      } else if (score < 80) {
+        resultMessage = 'Buon lavoro! Hai una buona conoscenza di base.';
+      } else {
+        resultMessage = 'Eccellente! Sei un vero esperto di storia medievale.';
+      }
+
+      resultsEl.innerHTML = `
+        <p class="mb-2">Punteggio: ${correctCount} su ${totalQuestions}</p>
+        <p class="text-base text-gray-600 font-normal">${resultMessage}</p>
+      `;
+
+      // Hide the submit button after showing results
+      document.getElementById('submit-btn').style.display = 'none';
+
+      // Smoothly scroll to the results.
+      resultsEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  </script>
+
+</body>
+</html>
+
