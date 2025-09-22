@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz - Comuni e Arti</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+    h1 { color: #333; }
+    .question { margin-bottom: 20px; padding: 10px; border: 1px solid #ccc; border-radius: 8px; }
+    .feedback { margin-top: 8px; font-weight: bold; }
+    .correct { color: green; }
+    .incorrect { color: red; }
+    button { margin-top: 10px; padding: 5px 10px; border-radius: 6px; border: none; background: #0077cc; color: white; cursor: pointer; }
+    button:hover { background: #005fa3; }
+  </style>
+</head>
+<body>
+  <h1>Quiz: Le corporazioni e le Arti</h1>
+
+  <div class="question" id="q1">
+    <p>1. Le Arti maggiori comprendevano:</p>
+    <label><input type="radio" name="q1" value="a"> a) Contadini e pastori</label><br>
+    <label><input type="radio" name="q1" value="b"> b) Mercanti, banchieri e notai</label><br>
+    <label><input type="radio" name="q1" value="c"> c) Calzolai e falegnami</label><br>
+    <button onclick="checkAnswer('q1','b')">Verifica</button>
+    <div class="feedback" id="fb-q1"></div>
+  </div>
+
+  <div class="question" id="q2">
+    <p>2. Perché fu introdotta la figura del podestà?</p>
+    <label><input type="radio" name="q2" value="a"> a) Per comandare l’esercito comunale</label><br>
+    <label><input type="radio" name="q2" value="b"> b) Per amministrare giustizia con neutralità</label><br>
+    <label><input type="radio" name="q2" value="c"> c) Per rappresentare le Arti minori</label><br>
+    <button onclick="checkAnswer('q2','b')">Verifica</button>
+    <div class="feedback" id="fb-q2"></div>
+  </div>
+
+  <div class="question" id="q3">
+    <p>3. Chi rappresentava gli interessi delle Arti minori?</p>
+    <label><input type="radio" name="q3" value="a"> a) Il vescovo-conte</label><br>
+    <label><input type="radio" name="q3" value="b"> b) Il Capitano del Popolo</label><br>
+    <label><input type="radio" name="q3" value="c"> c) Il podestà</label><br>
+    <button onclick="checkAnswer('q3','b')">Verifica</button>
+    <div class="feedback" id="fb-q3"></div>
+  </div>
+
+  <div class="question" id="q4">
+    <p>4. Com’era composta la milizia comunale?</p>
+    <label><input type="radio" name="q4" value="a"> a) Da soldati professionisti addestrati</label><br>
+    <label><input type="radio" name="q4" value="b"> b) Da cavalieri nobili pagati</label><br>
+    <label><input type="radio" name="q4" value="c"> c) Da cittadini non professionisti</label><br>
+    <button onclick="checkAnswer('q4','c')">Verifica</button>
+    <div class="feedback" id="fb-q4"></div>
+  </div>
+
+  <div class="question" id="q5">
+    <p>5. Quale città non era una Repubblica marinara?</p>
+    <label><input type="radio" name="q5" value="a"> a) Venezia</label><br>
+    <label><input type="radio" name="q5" value="b"> b) Amalfi</label><br>
+    <label><input type="radio" name="q5" value="c"> c) Milano</label><br>
+    <button onclick="checkAnswer('q5','c')">Verifica</button>
+    <div class="feedback" id="fb-q5"></div>
+  </div>
+
+  <div class="question" id="q6">
+    <p>6. Chi erano i Normanni?</p>
+    <label><input type="radio" name="q6" value="a"> a) Popolazioni scandinave che conquistarono il Sud Italia</label><br>
+    <label><input type="radio" name="q6" value="b"> b) Mercanti genovesi</label><br>
+    <label><input type="radio" name="q6" value="c"> c) Artigiani delle Arti minori</label><br>
+    <button onclick="checkAnswer('q6','a')">Verifica</button>
+    <div class="feedback" id="fb-q6"></div>
+  </div>
+
+  <script>
+    function checkAnswer(questionId, correctAnswer) {
+      const options = document.getElementsByName(questionId);
+      let selected = null;
+      for (const opt of options) {
+        if (opt.checked) selected = opt.value;
+      }
+      const feedback = document.getElementById('fb-' + questionId);
+      if (!selected) {
+        feedback.textContent = "Seleziona una risposta!";
+        feedback.className = "feedback incorrect";
+        return;
+      }
+      if (selected === correctAnswer) {
+        feedback.textContent = "Corretto!";
+        feedback.className = "feedback correct";
+      } else {
+        feedback.textContent = "Risposta sbagliata.";
+        feedback.className = "feedback incorrect";
+      }
+    }
+  </script>
+</body>
+</html>
